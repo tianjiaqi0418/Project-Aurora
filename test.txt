@@ -1,5 +1,1 @@
-<<<<<<< HEAD
-version: A branch
-=======
-version: B branch
->>>>>>> B
+version: A + B merged
