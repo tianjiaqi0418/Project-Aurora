@@ -1,1 +1,2 @@
 version: A + B merged
+hello from feature branch
